@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Order</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="css/font-awesome/css/font-awesome.css">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<header class="navbar">
+    <nav class="navbar-menu">
+        <div class="container">
+            <h2>🍔 Food Order</h2>
+        </div>
+    </nav>
+</header>
+
+<!-- ================= ORDER SECTION ================= -->
+<section class="order">
+    <div class="container">
+
+        <h2 class="text-center">Confirm Your Order</h2>
+
+        <!-- CART TABLE -->
+        <table class="tbl-full" border="1">
+            <tr>
+                <th>S.N.</th>
+                <th>Food</th>
+                <th>Name</th>
+                <th>Price</th>
+                <th>Qty</th>
+                <th>Total</th>
+                <th>Action</th>
+            </tr>
+
+            <tr>
+                <td>1</td>
+                <td><img src="img/food/p1.jpg" width="50"></td>
+                <td>Pizza</td>
+                <td>$ 200</td>
+                <td>1</td>
+                <td>$ 200</td>
+                <td><a href="#" class="btn-delete">❌</a></td>
+            </tr>
+
+            <tr>
+                <td>2</td>
+                <td><img src="img/food/s1.jpg" width="50"></td>
+                <td>Sandwich</td>
+                <td>$ 100</td>
+                <td>1</td>
+                <td>$ 100</td>
+                <td><a href="#" class="btn-delete">❌</a></td>
+            </tr>
+
+            <tr>
+                <th colspan="5">Total</th>
+                <th>$300</th>
+                <th></th>
+            </tr>
+        </table>
+
+        <!-- USER FORM -->
+        <form class="form">
+            <fieldset>
+                <legend>Delivery Details</legend>
+
+                <p>Full Name</p>
+                <input type="text" placeholder="Enter your name..." required>
+
+                <p>Phone Number</p>
+                <input type="text" placeholder="Enter your phone..." required>
+
+                <p>Email</p>
+                <input type="email" placeholder="Enter your email..." required>
+
+                <p>Address</p>
+                <input type="text" placeholder="Enter your address..." required>
+
+                <br><br>
+
+                <!-- ✅ BUTTON FIXED -->
+                <button type="button" onclick="placeOrder()" class="btn-primary">
+                    Confirm Order
+                </button>
+
+            </fieldset>
+        </form>
+
+    </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="text-center">
+    <p>© 2026 Food Website | All rights reserved</p>
+</footer>
+
+<!-- ================= JS ================= -->
+
+<!-- jQuery -->
+<script src="https://code.jquery.com/jquery-3.6.0.js"></script>
+
+<!-- Your JS -->
+<script src="js/custom.js"></script>
+
+</body>
+</html>
